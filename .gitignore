@@ -1,0 +1,5 @@
+work/*.duckdb
+work/*.duckdb.wal
+.ipynb_checkpoints/
+__pycache__/
+.env
